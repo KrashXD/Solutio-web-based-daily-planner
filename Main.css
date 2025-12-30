@@ -700,15 +700,6 @@ li {
 
 @media (max-width: 768px) {
 
-  .sidebar {
-    width: 80%;
-    max-width: 300px;
-  }
-
-}
-
-@media (max-width: 768px) {
-
   .popup-box {
     width: 90%;
     padding: 20px;
@@ -817,4 +808,5 @@ li {
   }
 
 }
+
 
