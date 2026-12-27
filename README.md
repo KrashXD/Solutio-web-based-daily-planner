@@ -51,7 +51,7 @@ Solutio---Planner/
 ## 👨‍💻 Contributors
 
 - Utkarsh Jain
-- Vaani
+- Vaani Dhiman
 - Saniya
 
 ---
